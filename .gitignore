@@ -1,3 +1,13 @@
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+# Object file
+*.o
+
+# Ada Library Information
+*.ali
+=======
+>>>>>>> temp-branch
 /.phpunit.cache
 /bootstrap/ssr
 /node_modules
@@ -43,3 +53,7 @@ yarn-error.log
 /boost.json
 /opencode.json
 /opencode.jsonc
+<<<<<<< HEAD
+=======
+>>>>>>> 93ebded (first commit)
+>>>>>>> temp-branch
