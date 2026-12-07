@@ -1,0 +1,25 @@
+<?php
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+return new class extends Migration
+{
+    public function up(): void
+    {
+        Schema::create('organization_structures', function (Blueprint $table) {
+            $table->id();
+            $table->string('position'); // contoh: Ketua Program Studi
+            $table->string('official_name')->nullable(); // opsional jika ingin menampilkan nama pejabat
+            $table->text('scope');
+            $table->unsignedInteger('order')->default(1);
+            $table->timestamps();
+        });
+    }
+
+    public function down(): void
+    {
+        Schema::dropIfExists('organization_structures');
+    }
+};
